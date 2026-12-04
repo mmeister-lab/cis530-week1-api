@@ -11,7 +11,6 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.Map;
 /*
@@ -32,7 +31,7 @@ public class HelloController {
     @GetMapping("/hello")
     public String hello() {
     /*Return a message as plain text*/
-   return  "Azizian, Welecome to CIS-530!";
+   return  "Azizian, Welcome to CIS-530!";
     }
     /**
      * Processes an HTTP GET request to the /info endpoint.
