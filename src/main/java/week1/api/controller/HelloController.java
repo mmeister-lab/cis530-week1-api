@@ -31,7 +31,7 @@ public class HelloController {
     @GetMapping("/hello")
     public String hello() {
     /*Return a message as plain text*/
-   return  "Azizian, Welcome to CIS-530!";
+   return  "Meister, Welcome to CIS-530  Server-Side Development!";
     }
     /**
      * Processes an HTTP GET request to the /info endpoint.
@@ -48,6 +48,10 @@ public class HelloController {
         data.put("course","CIS 530");
         data.put("week",1);
         data.put("technology","Spring Boot 4");
+        data.put("courseName", "Server-Side Development");
+        data.put("language", "Java");
+        data.put("buildTool", "Maven");
+        data.put("project", "REST API");
         /*Spring Boot automatically serializes the map into JSON.*/
         return data;
     }
